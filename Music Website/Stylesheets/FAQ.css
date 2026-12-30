@@ -1,0 +1,489 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body {
+    background-color: #880808;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Nav Bar */
+.navbar {
+    height: 15vh;
+    width: 100%;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 10%;
+    padding-right: 10%;
+    background: black;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+}
+
+nav .logo span {
+    color: #ea1538;
+}
+
+nav ul li {
+    list-style-type: none;
+    display: inline-block;
+    padding: 10px 40px;
+    border-right: 1px solid white;
+}
+
+nav ul li:last-child {
+    border-right: none;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover:not(.active) {
+    color: #ea1538;
+    transition: .3s;
+}
+
+.active {
+    color: #ea1538;
+}
+
+button {
+    border: none;
+    background: #ea1538;
+    padding: 12px 30px;
+    border-radius: 30px;
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    transition: .4s;
+}
+
+button:hover {
+    transform: scale(1.3);
+    cursor: pointer;
+}
+
+/* FAQ HEADER */
+
+.faq-header {
+    text-align: center;
+    margin-bottom: 65px;
+    padding: 10px 0;
+}
+
+.faq-eyebrow {
+    color: #e8c9a8;
+    font-size: 13px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+#faq-title {
+    font-family: Georgia, serif;
+    font-size: 58px;
+    font-weight: normal;
+    line-height: 1.2;
+    color: #fff1e3;
+    margin-bottom: 20px;
+}
+
+.faq-subtitle {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-style: italic;
+    color: #f0dcd0;
+    margin-top: 20px;
+}
+
+/* FAQ SECTIONS */
+
+.faq-section {
+    max-width: 850px;
+    width: 100%;
+    margin: 0 auto 65px auto;
+}
+
+.faq-section h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: normal;
+    color: #e8c9a8;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(232, 201, 168, 0.5);
+}
+
+/* FAQ QUESTIONS */
+
+.faq-item {
+    border-bottom: 1px solid rgba(232, 201, 168, 0.3);
+}
+
+.faq-question {
+    width: 100%;
+    background: transparent;
+    border: none;
+    color: #fff1e3;
+    padding: 22px 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    font-family: Georgia, serif;
+    font-size: 19px;
+    cursor: pointer;
+    position: relative;
+    transition: color 0.4s ease;
+}
+
+.faq-question:hover {
+    color: #e8c9a8;
+}
+
+.faq-question span {
+    display: inline-block;
+    flex-shrink: 0;
+    font-family: Arial, sans-serif;
+    font-size: 25px;
+    font-weight: normal;
+    color: #e8c9a8;
+    transition: transform 0.4s ease, color 0.4s ease;
+}
+
+.faq-question:hover span {
+    color: #fff1e3;
+}
+
+.faq-item.active .faq-question span {
+    transform: rotate(180deg);
+    color: #fff1e3;
+}
+
+.faq-question:focus-visible {
+    outline: 2px solid #e8c9a8;
+    outline-offset: 4px;
+    border-radius: 3px;
+}
+
+.faq-question:focus:not(:focus-visible) {
+    outline: none;
+}
+
+/* FAQ ANSWERS */
+
+.faq-answer {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.4s ease;
+}
+
+.faq-item.active .faq-answer {
+    grid-template-rows: 1fr;
+}
+
+.faq-answer-content {
+    overflow: hidden;
+    padding: 0;
+    color: #f0dcd0;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.faq-answer-content p {
+    color: #f0dcd0;
+    margin: 0 0 15px;
+}
+
+.faq-answer-content h3 {
+    color: #e8c9a8;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-weight: normal;
+    margin: 18px 0 8px;
+}
+
+.faq-answer-content ul {
+    padding-left: 25px;
+    margin: 0 0 15px;
+}
+
+.faq-answer-content li {
+    color: #f0dcd0;
+    padding: 3px 0;
+}
+
+/* FAQ STYLE OVERRIDES */
+
+.faq-section .faq-question {
+    margin: 0;
+    border-radius: 0;
+    transform: none;
+    background: transparent;
+    padding: 22px 5px;
+}
+
+.faq-section .faq-question:hover {
+    transform: none;
+    padding-left: 5px;
+}
+
+.faq-section .faq-answer {
+    margin: 0;
+    padding: 0;
+}
+
+.faq-section .faq-answer-content {
+    margin: 0;
+    padding: 0;
+}
+
+/* FAQ DIVIDER */
+
+.faq-divider {
+    position: relative;
+    width: 65%;
+    height: 2px;
+    background: linear-gradient(
+        to right,
+        transparent,
+        #e8c9a8,
+        transparent
+    );
+    margin: 65px auto;
+    opacity: 0.9;
+}
+
+.faq-divider::after {
+    content: "";
+    position: absolute;
+    width: 36px;
+    height: 12px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    background:
+        radial-gradient(circle, #e8c9a8 0 4px, transparent 4.5px)
+        left center / 12px 12px no-repeat,
+
+        radial-gradient(circle, #f5d9b5 0 5px, transparent 5.5px)
+        center center / 12px 12px no-repeat,
+
+        radial-gradient(circle, #e8c9a8 0 4px, transparent 4.5px)
+        right center / 12px 12px no-repeat;
+}
+
+/* Mobile Layout */
+
+@media screen and (max-width: 768px) {
+
+    /* Navigation */
+    .navbar {
+        height: auto;
+        min-height: 0;
+    }
+
+    nav {
+        flex-direction: column;
+        padding: 20px 10px;
+        gap: 12px;
+    }
+
+    nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+        gap: 4px;
+    }
+
+    nav ul li {
+        padding: 8px 9px;
+        border-right: none;
+    }
+
+    nav ul li a {
+        font-size: 13px;
+    }
+
+    .logo {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    nav button {
+        padding: 10px 25px;
+        font-size: 14px;
+    }
+
+    /* FAQ Header */
+    .wrapper {
+        padding: 55px 5% 35px;
+    }
+
+    .faq-header {
+        margin-bottom: 45px;
+    }
+
+    #faq-title {
+        font-size: 40px;
+        line-height: 1.25;
+    }
+
+    .faq-eyebrow {
+        font-size: 11px;
+        letter-spacing: 4px;
+    }
+
+    .faq-subtitle {
+        font-size: 15px;
+        line-height: 1.6;
+        padding: 0 10px;
+    }
+
+    /* FAQ Sections */
+    .faq-section {
+        margin-bottom: 45px;
+    }
+
+    .faq-section h2 {
+        font-size: 25px;
+    }
+
+    .faq-question,
+    .faq-section .faq-question {
+        font-size: 17px;
+        padding: 18px 5px;
+        gap: 12px;
+        line-height: 1.5;
+    }
+
+    .faq-question span {
+        font-size: 23px;
+    }
+
+    .faq-answer-content {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .faq-divider {
+        width: 80%;
+        margin: 45px auto;
+    }
+}
+
+/* Very Small Phones */
+
+@media screen and (max-width: 450px) {
+
+    .logo {
+        font-size: 21px;
+    }
+
+    nav ul li {
+        padding: 7px 6px;
+    }
+
+    nav ul li a {
+        font-size: 12px;
+    }
+
+    #faq-title {
+        font-size: 32px;
+    }
+
+    .faq-eyebrow {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .faq-subtitle {
+        font-size: 13px;
+    }
+
+    .faq-section h2 {
+        font-size: 23px;
+    }
+
+    .faq-question,
+    .faq-section .faq-question {
+        font-size: 15px;
+        padding: 16px 4px;
+    }
+
+    .faq-question span {
+        font-size: 21px;
+    }
+
+    .faq-answer-content {
+        font-size: 14px;
+    }
+}
+
+/* Mobile Landscape */
+
+@media screen and (orientation: landscape) and (max-height: 500px) {
+
+    .navbar {
+        height: auto !important;
+        min-height: 0;
+    }
+
+    nav {
+        flex-direction: column;
+        padding: 12px 10px;
+        gap: 8px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    nav ul li {
+        padding: 5px 8px;
+    }
+
+    nav ul li a {
+        font-size: 12px;
+    }
+
+    nav button {
+        padding: 8px 20px;
+        font-size: 13px;
+    }
+
+    .wrapper {
+        width: 90%;
+        margin: 0 auto;
+        padding: 25px 0 30px;
+    }
+
+    .faq-header {
+        margin: 0 auto 35px;
+        padding: 10px 0;
+    }
+
+    #faq-title {
+        font-size: 30px;
+        line-height: 1.3;
+    }
+}
