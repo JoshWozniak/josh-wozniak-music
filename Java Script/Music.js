@@ -165,5 +165,16 @@ albums.forEach(album => {
 // INITIALIZE THE PAGE
 // ==========================================
 
-// Display the first album when the page loads
+// Check whether a featured release was passed from Home
+const urlParams = new URLSearchParams(window.location.search);
+const selectedRelease = urlParams.get("release");
+
+// Open the matching album
+if (selectedRelease === "run-for-your-life") {
+    currentAlbum = 1;
+} else {
+    currentAlbum = 0;
+}
+
+// Display the selected album
 updateCarousel();

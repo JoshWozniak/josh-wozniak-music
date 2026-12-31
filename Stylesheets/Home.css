@@ -5,7 +5,19 @@
     font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
-/* Navigation Bar */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #880808;
+    color: white;
+}
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+
 .navbar {
     min-height: 15vh;
     width: 100%;
@@ -17,16 +29,17 @@ nav {
     justify-content: space-between;
     min-height: 15vh;
     padding: 20px 10%;
-    background: black;
+    background: #000000;
+    border-bottom: 2px solid #e8c9a8;
 }
 
 .logo {
-    color: white;
+    color: #ffffff;
     font-size: 28px;
 }
 
 nav .logo span {
-    color: #ea1538;
+    color: #e8c9a8;
 }
 
 nav ul {
@@ -38,8 +51,8 @@ nav ul {
 nav ul li {
     list-style-type: none;
     display: inline-block;
-    padding: 10px 40px;
-    border-right: 1px solid white;
+    padding: 10px 30px;
+    border-right: 1px solid #e8c9a8;
 }
 
 nav ul li:last-child {
@@ -47,88 +60,378 @@ nav ul li:last-child {
 }
 
 nav ul li a {
-    color: white;
+    color: #ffffff;
     text-decoration: none;
     font-weight: bold;
-}
-
-nav ul li a:hover:not(.active) {
-    color: #ea1538;
     transition: .3s;
 }
 
+nav ul li a:hover:not(.active) {
+    color: #e8c9a8;
+}
+
 .active {
-    color: #ea1538;
+    color: #e8c9a8;
 }
 
 nav button {
-    border: none;
-    background: #ea1538;
+    border: 1px solid #e8c9a8;
+    background: #880808;
     padding: 12px 30px;
     border-radius: 30px;
-    color: white;
+    color: #ffffff;
     font-weight: bold;
     font-size: 15px;
     transition: .4s;
 }
 
 nav button:hover {
-    transform: scale(1.1);
+    transform: scale(1.08);
     cursor: pointer;
+    background: #a50d0d;
 }
 
-/* Homepage Background */
-.Josh-Wozniak-Music-Text {
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
     min-height: 85vh;
     width: 100%;
+    position: relative;
+
+    background-color: #880808;
+
     background-image:
-        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
-        url("../Photos/Josh Wozniak Music Logo.jpg");
-    background-size: cover;
-    background-position: center;
+        linear-gradient(
+            90deg,
+            #880808 0%,
+            rgba(136, 8, 8, 0.95) 25%,
+            rgba(136, 8, 8, 0.5) 65%,
+            rgba(136, 8, 8, 0.1) 100%
+        ),
+        url("../Photos/Miracle Bass Vocals.jpg");
+
+    background-size: auto 100%;
+    background-position: right center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero-subtitle,
+.section-label {
+    color: #e8c9a8;
+    font-size: 13px;
+    letter-spacing: 5px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(55px, 8vw, 115px);
+    font-weight: normal;
+    letter-spacing: 3px;
+    line-height: 1.1;
+}
+
+.gold-line {
+    width: 85px;
+    height: 3px;
+    background: #e8c9a8;
+    margin: 30px 0;
+}
+
+.hero-description {
+    max-width: 550px;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #dddddd;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.primary-button,
+.secondary-button {
+    display: inline-block;
+    padding: 16px 28px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.primary-button {
+    background: #5c0000;
+    color: #fff1e3;
+    border: 2px solid #e8c9a8;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.primary-button:hover {
+    background: #720000;
+    border-color: #fff1e3;
+    color: white;
+}
+
+.secondary-button {
+    border: 1px solid #e8c9a8;
+    color: #e8c9a8;
+}
+
+.secondary-button:hover {
+    background: #e8c9a8;
+    color: black;
+}
+
+.hero-scroll {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    color: #e8c9a8;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.hero-scroll div {
+    height: 35px;
+    width: 1px;
+    background: #e8c9a8;
+    margin: 12px auto 0;
+}
+
+/* =========================
+   INTRODUCTION
+========================= */
+
+.introduction {
+    padding: 110px 15%;
+    text-align: center;
+    background: #160d0d;
+}
+
+.intro-heading h2,
+.explore-heading h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(35px, 5vw, 60px);
+    font-weight: normal;
+}
+
+.intro-heading .gold-line,
+.explore-heading .gold-line {
+    margin: 30px auto;
+}
+
+.intro-text {
+    max-width: 750px;
+    margin: 0 auto;
+    color: #c9c9c9;
+    font-size: 17px;
+    line-height: 2;
+}
+
+.text-link {
+    display: inline-block;
+    margin: 35px;
+    color: #e8c9a8;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.text-link:hover {
+    color: white;
+}
+
+/* =========================
+   FEATURED MUSIC
+========================= */
+
+.featured-music {
+    min-height: 650px;
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 30px;
+    gap: 100px;
+    padding: 100px 12%;
+    background: #0d0909;
 }
 
-/* Homepage Title */
-.text {
+.featured-image {
+    width: 380px;
+    flex-shrink: 0;
+}
+
+.featured-image img {
     width: 100%;
+    display: block;
+    box-shadow: 15px 15px 0 #880808;
+}
+
+.featured-content {
+    max-width: 500px;
+}
+
+.featured-content h2 {
+    font-family: Georgia, Serif;
+    font-size: clamp(40px, 5vw, 65px);
+    font-weight: normal;
+}
+
+.featured-content h3 {
+    color: #e8c9a8;
+    font-size: 20px;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.featured-content p:not(.section-label) {
+    color: #c9c9c9;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+/* =========================
+   EXPLORE SECTION
+========================= */
+
+.explore {
+    padding: 110px 10%;
+    background: #160d0d;
+}
+
+.explore-heading {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.explore-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.explore-card {
+    display: block;
+    min-height: 260px;
+    padding: 35px 25px;
+    background: #211515;
+    border-bottom: 3px solid #880808;
+    color: white;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.explore-card:hover {
+    transform: translateY(-8px);
+    background: #2c1a1a;
+    border-bottom-color: #e8c9a8;
+}
+
+.explore-card span {
+    color: #e8c9a8;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.explore-card h3 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: normal;
+    margin: 35px 0 15px;
+}
+
+.explore-card p {
+    color: #bbbbbb;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.card-arrow {
+    color: #e8c9a8;
+    font-size: 25px;
+    margin-top: 20px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: black;
+    padding: 55px 20px;
     text-align: center;
 }
 
-.text h1 {
-    font-family: "Montserrat", sans-serif;
-    font-size: clamp(35px, 8vw, 150px);
-    text-transform: uppercase;
-    font-weight: 900;
-    letter-spacing: clamp(3px, 1.3vw, 20px);
-    color: #ffffff;
-    line-height: 1.15;
-    overflow-wrap: break-word;
+footer h2 {
+    font-size: 25px;
+    margin-bottom: 12px;
 }
 
-/* Smaller Screens */
-@media screen and (max-width: 1000px) {
+footer h2 span {
+    color: #e8c9a8;
+}
+
+footer p {
+    color: #999;
+    font-size: 13px;
+}
+
+footer .copyright {
+    margin-top: 30px;
+    font-size: 11px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media screen and (max-width: 1100px) {
+
     nav {
         padding: 20px 5%;
         flex-wrap: wrap;
         justify-content: center;
-        gap: 15px;
+        gap: 20px;
     }
 
     nav ul li {
         padding: 10px 15px;
     }
+
+    .featured-music {
+        gap: 50px;
+        padding: 80px 7%;
+    }
+
+    .explore-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
 }
 
-/* Mobile Screens */
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 700px) {
+
     nav {
         flex-direction: column;
         padding: 20px 10px;
-        gap: 12px;
+        gap: 15px;
     }
 
     nav ul {
@@ -143,7 +446,7 @@ nav button:hover {
     }
 
     nav ul li a {
-        font-size: 13px;
+        font-size: 12px;
     }
 
     .logo {
@@ -156,33 +459,170 @@ nav button:hover {
         font-size: 14px;
     }
 
-    .Josh-Wozniak-Music-Text {
+    .hero {
         min-height: 75vh;
-        padding: 20px 12px;
+        padding: 70px 7%;
+        background-position: center center;
     }
 
-    .text h1 {
-        font-size: clamp(32px, 9vw, 55px);
-        letter-spacing: 3px;
-        line-height: 1.2;
+    .hero h1 {
+        font-size: clamp(45px, 11vw, 70px);
     }
+
+    .hero-subtitle {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .introduction {
+        padding: 80px 8%;
+    }
+
+    .intro-text {
+        font-size: 15px;
+    }
+
+    .featured-music {
+        flex-direction: column;
+        text-align: center;
+        padding: 80px 8%;
+        gap: 55px;
+    }
+
+    .featured-image {
+        width: min(100%, 320px);
+    }
+
+    .featured-content .gold-line {
+        margin: 25px auto;
+    }
+
+    .explore {
+        padding: 80px 7%;
+    }
+
+    .explore-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .explore-card {
+        min-height: 220px;
+    }
+
 }
 
-/* Very Small Phones */
 @media screen and (max-width: 380px) {
+
     nav ul li {
         padding: 7px 6px;
     }
 
     nav ul li a {
-        font-size: 12px;
+        font-size: 11px;
     }
 
     .logo {
         font-size: 21px;
     }
 
-    .text h1 {
-        font-size: 32px;
+    .hero h1 {
+        font-size: 42px;
+    }
+
+}
+
+/* =========================
+   MOBILE NAVIGATION
+========================= */
+
+/* Portrait phones */
+@media screen and (max-width: 700px) and (orientation: portrait) {
+
+    .navbar {
+        height: auto;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px 5%;
+        text-align: center;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    nav ul {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    nav ul li {
+        padding: 8px 12px;
+        border-right: none;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+    }
+
+    nav button {
+        padding: 10px 24px;
+        font-size: 14px;
+    }
+}
+
+/* Landscape phones */
+@media screen and (max-width: 900px) and (orientation: landscape) {
+
+    .navbar {
+        height: auto;
+    }
+
+    nav {
+        min-height: 75px;
+        padding: 12px 4%;
+        gap: 10px;
+    }
+
+    .logo {
+    font-size: 19px;
+    white-space: nowrap;
+    margin: 0;
+    padding: 0;
+    line-height: normal;
+}
+
+    nav ul {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    nav ul li {
+        padding: 6px 10px;
+        border-right: 1px solid white;
+    }
+
+    nav ul li a {
+        font-size: 12px;
+    }
+
+    nav button {
+        padding: 9px 16px;
+        font-size: 12px;
+        white-space: nowrap;
     }
 }
