@@ -1,0 +1,188 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* Navigation Bar */
+.navbar {
+    min-height: 15vh;
+    width: 100%;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 15vh;
+    padding: 20px 10%;
+    background: black;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+}
+
+nav .logo span {
+    color: #ea1538;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav ul li {
+    list-style-type: none;
+    display: inline-block;
+    padding: 10px 40px;
+    border-right: 1px solid white;
+}
+
+nav ul li:last-child {
+    border-right: none;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover:not(.active) {
+    color: #ea1538;
+    transition: .3s;
+}
+
+.active {
+    color: #ea1538;
+}
+
+nav button {
+    border: none;
+    background: #ea1538;
+    padding: 12px 30px;
+    border-radius: 30px;
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    transition: .4s;
+}
+
+nav button:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+/* Homepage Background */
+.Josh-Wozniak-Music-Text {
+    min-height: 85vh;
+    width: 100%;
+    background-image:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("../Photos/Josh Wozniak Music Logo.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+}
+
+/* Homepage Title */
+.text {
+    width: 100%;
+    text-align: center;
+}
+
+.text h1 {
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(35px, 8vw, 150px);
+    text-transform: uppercase;
+    font-weight: 900;
+    letter-spacing: clamp(3px, 1.3vw, 20px);
+    color: #ffffff;
+    line-height: 1.15;
+    overflow-wrap: break-word;
+}
+
+/* Smaller Screens */
+@media screen and (max-width: 1000px) {
+    nav {
+        padding: 20px 5%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav ul li {
+        padding: 10px 15px;
+    }
+}
+
+/* Mobile Screens */
+@media screen and (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        padding: 20px 10px;
+        gap: 12px;
+    }
+
+    nav ul {
+        justify-content: center;
+        width: 100%;
+        gap: 4px;
+    }
+
+    nav ul li {
+        padding: 8px 9px;
+        border-right: none;
+    }
+
+    nav ul li a {
+        font-size: 13px;
+    }
+
+    .logo {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    nav button {
+        padding: 10px 25px;
+        font-size: 14px;
+    }
+
+    .Josh-Wozniak-Music-Text {
+        min-height: 75vh;
+        padding: 20px 12px;
+    }
+
+    .text h1 {
+        font-size: clamp(32px, 9vw, 55px);
+        letter-spacing: 3px;
+        line-height: 1.2;
+    }
+}
+
+/* Very Small Phones */
+@media screen and (max-width: 380px) {
+    nav ul li {
+        padding: 7px 6px;
+    }
+
+    nav ul li a {
+        font-size: 12px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .text h1 {
+        font-size: 32px;
+    }
+}
